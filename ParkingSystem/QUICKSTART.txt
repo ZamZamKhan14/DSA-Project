@@ -1,0 +1,45 @@
+QUICK START GUIDE FOR VISUAL STUDIO
+====================================
+
+OPTION 1: Using Visual Studio 2019 or Later (Easiest)
+------------------------------------------------------
+1. Extract the ZIP file
+2. Open Visual Studio
+3. Go to File → Open → Folder
+4. Navigate to and select the ParkingSystem folder
+5. Wait for CMake to auto-load (you should see CMakeLists.txt in the folder view)
+6. In Solution Explorer, right-click on the project and select "Select Startup Item"
+7. Choose "parking_system.exe" or "parking_system"
+8. Click Build → Build All (or Ctrl+Shift+B)
+9. Click Debug → Start Debugging (or F5) to run
+
+OPTION 2: Using Visual Studio with CMake GUI
+----------------------------------------------
+1. Extract the ZIP file
+2. Download and install CMake from https://cmake.org/download/
+3. Open CMake GUI
+4. Set "Where is the source code" to: [path]/ParkingSystem
+5. Set "Where to build the binaries" to: [path]/ParkingSystem/build
+6. Click "Configure" and select your Visual Studio version
+7. Click "Generate"
+8. Click "Open Project" (this will open Visual Studio)
+9. In Visual Studio, select Release configuration and build
+10. Run the executable
+
+OPTION 3: Using Command Line (Fast)
+------------------------------------
+1. Extract the ZIP file
+2. Open Command Prompt or PowerShell
+3. Navigate to the ParkingSystem folder
+4. Run: g++ -std=c++17 -Iinclude src/*.cpp -o parking_system.exe
+5. Run: parking_system.exe
+
+ALL FILES INCLUDED:
+- 8 header files (.h) in include/
+- 8 implementation files (.cpp) in src/
+- 1 main.cpp with 10 test cases
+- CMakeLists.txt for automated building
+- README.md with detailed documentation
+- This quick start guide
+
+NO EXTERNAL DEPENDENCIES - Everything is pure C++ using standard DSA concepts!
